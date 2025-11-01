@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Dark theme healthcare design system */
+    --background: 220 20% 8%;
+    --foreground: 180 10% 95%;
+
+    --card: 220 18% 12%;
+    --card-foreground: 180 10% 95%;
+
+    --popover: 220 18% 10%;
+    --popover-foreground: 180 10% 95%;
+
+    /* Teal primary - medical trust */
+    --primary: 174 72% 56%;
+    --primary-foreground: 220 20% 8%;
+    --primary-glow: 174 72% 66%;
+
+    /* Blue secondary - innovation */
+    --secondary: 210 100% 60%;
+    --secondary-foreground: 220 20% 8%;
+
+    --muted: 220 15% 18%;
+    --muted-foreground: 180 5% 65%;
+
+    --accent: 174 60% 45%;
+    --accent-foreground: 180 10% 98%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 180 10% 98%;
+
+    --border: 220 15% 20%;
+    --input: 220 15% 18%;
+    --ring: 174 72% 56%;
+
+    --radius: 0.75rem;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(220 20% 8%) 0%, hsl(220 25% 12%) 50%, hsl(174 30% 15%) 100%);
+    --gradient-card: linear-gradient(135deg, hsl(220 18% 12%) 0%, hsl(220 20% 14%) 100%);
+    --gradient-primary: linear-gradient(135deg, hsl(174 72% 56%) 0%, hsl(174 72% 66%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(174 72% 56%) 0%, hsl(210 100% 60%) 100%);
+
+    /* Shadows with glow */
+    --shadow-glow: 0 0 40px hsl(174 72% 56% / 0.15);
+    --shadow-card: 0 4px 20px hsl(220 20% 5% / 0.5);
+    --shadow-primary: 0 8px 30px hsl(174 72% 56% / 0.25);
+
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
